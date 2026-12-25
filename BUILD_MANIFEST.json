@@ -1,0 +1,36 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "eebeb70aa1c7f26ffbb421ca07154bf5c52d3ee39c8be1a41bc5dec2b8e4e005",
+    "references/capabilities/aso-first.md": "0141c27263733cf745a5f470f98ba121ac1d7099a60219445c4fea312b99bb44",
+    "references/capabilities/complaint-pool-mining.md": "bed8d2db42b1eb90fce48988856f2bdcefc3ff6d29d751373347e0e71a6b176d",
+    "references/capabilities/review-mining.md": "45a5178ecc29251553c738d9b4014d5591b16f7f5140770ad6180b22f4a6ccb5",
+    "references/capabilities/store-three-metric-scan.md": "59df8c45744e16772162d961b8818d18b3dd470667418bbdee57ad82e9a29dbc",
+    "references/capabilities/three-question-gate.md": "3c5f12ccd706fd849d99395d1bc96256085fa834593884c8e23a5216d4dbf419",
+    "references/capabilities/willingness-to-pay-check.md": "1f8f2029a1e4643e088336726ad21d3938f78b80f90f6a8de26e029cdf141bea",
+    "references/capability-index.md": "825d33594ce7f24e6d986b230949234a5ec8da3917c883a35a4c221657367e9a",
+    "references/cheatsheet.md": "3cdff20e93caa21083c30ef7be46810afbece65af2fa55ce3f3290870f659090",
+    "references/glossary.md": "dde254f372905474801806d1a0e3c34467fcb788023725583b44e77532b50098",
+    "references/overview.md": "9caf1c0d0d3f00520393473571cff252540276e13237c43ad83c83712abe4cb8"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.app-demand-validator",
+  "bundle_sha256": "00a8aef5408c0731ccaacef365c295ddc45834180e83af4564a55cb67b4db329",
+  "variant": "single",
+  "run_id": "run-20261225-083158-2c41c0",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 6,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

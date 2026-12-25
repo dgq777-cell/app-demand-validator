@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.json.out
+out.json
+reviews.json
+.DS_Store
+.venv/
+*.egg-info/
